@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+    <linearGradient id="boxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#172038" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="18" fill="#070b14" />
+  <rect x="24" y="20" width="912" height="54" rx="12" fill="url(#headerGrad)" opacity="0.92" />
+  <text x="480" y="53" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">
+    OS Scheduling Simulator — System Architecture
+  </text>
+
+  <!-- Layer 1: UI -->
+  <rect x="24" y="96" width="912" height="145" rx="14" fill="url(#boxGrad)" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="44" y="124" fill="#60a5fa" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">
+    1. Presentation Layer (Next.js App Router + React 19 + Tailwind CSS + Recharts)
+  </text>
+  <rect x="44" y="142" width="164" height="76" rx="10" fill="#0b1222" stroke="#334155" />
+  <text x="126" y="172" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Sidebar &amp; Presets</text>
+  <text x="126" y="194" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Navigation &amp; Workloads</text>
+
+  <rect x="222" y="142" width="164" height="76" rx="10" fill="#0b1222" stroke="#334155" />
+  <text x="304" y="172" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Process &amp; Algo Inputs</text>
+  <text x="304" y="194" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">AT, BT, Priority, Quantum</text>
+
+  <rect x="400" y="142" width="164" height="76" rx="10" fill="#0b1222" stroke="#334155" />
+  <text x="482" y="172" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Interactive Gantt</text>
+  <text x="482" y="194" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Playback &amp; Swimlanes</text>
+
+  <rect x="578" y="142" width="164" height="76" rx="10" fill="#0b1222" stroke="#334155" />
+  <text x="660" y="172" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">PCB State Visualizer</text>
+  <text x="660" y="194" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">New / Ready / Run / Term</text>
+
+  <rect x="756" y="142" width="160" height="76" rx="10" fill="#0b1222" stroke="#334155" />
+  <text x="836" y="172" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Recharts Compare</text>
+  <text x="836" y="194" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Benchmarks &amp; CSV Export</text>
+
+  <!-- Arrow down -->
+  <path d="M480 241 L480 269" stroke="#818cf8" stroke-width="2.5" />
+  <polygon points="480,275 474,265 486,265" fill="#818cf8" />
+
+  <!-- Layer 2: Core Engine -->
+  <rect x="24" y="276" width="912" height="128" rx="14" fill="url(#boxGrad)" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="44" y="304" fill="#c084fc" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">
+    2. Pure TypeScript Scheduling Engine (src/algorithms/)
+  </text>
+  <rect x="44" y="320" width="164" height="66" rx="10" fill="#0b1222" stroke="#475569" />
+  <text x="126" y="348" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">fcfs.ts</text>
+  <text x="126" y="368" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Non-Preemptive FIFO</text>
+
+  <rect x="222" y="320" width="164" height="66" rx="10" fill="#0b1222" stroke="#475569" />
+  <text x="304" y="348" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">sjf.ts</text>
+  <text x="304" y="368" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">SJF (NP) &amp; SRTF (P)</text>
+
+  <rect x="400" y="320" width="164" height="66" rx="10" fill="#0b1222" stroke="#475569" />
+  <text x="482" y="348" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">priority.ts</text>
+  <text x="482" y="368" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Priority NP &amp; Preemptive</text>
+
+  <rect x="578" y="320" width="164" height="66" rx="10" fill="#0b1222" stroke="#475569" />
+  <text x="660" y="348" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">roundRobin.ts</text>
+  <text x="660" y="368" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Time-Sliced Ready Queue</text>
+
+  <rect x="756" y="320" width="160" height="66" rx="10" fill="#0b1222" stroke="#475569" />
+  <text x="836" y="348" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="700">helpers.ts</text>
+  <text x="836" y="368" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="10">Metrics, Idle &amp; Snapshots</text>
+
+  <!-- Arrow down -->
+  <path d="M480 404 L480 432" stroke="#34d399" stroke-width="2.5" />
+  <polygon points="480,438 474,428 486,428" fill="#34d399" />
+
+  <!-- Layer 3: Utils & Testing -->
+  <rect x="24" y="439" width="912" height="80" rx="14" fill="url(#boxGrad)" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="44" y="467" fill="#34d399" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">
+    3. Validation, Presets &amp; Automated Verification (src/utils/ + tests/)
+  </text>
+  <text x="44" y="495" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="12">
+    validation.ts (Bounds, Integer &amp; Duplicate Checks)  •  presets.ts (4 Study Workloads)  •  formatters.ts (CSV)  •  Vitest Suite (tests/*.test.ts)
+  </text>
+</svg>
